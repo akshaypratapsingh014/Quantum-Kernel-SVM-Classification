@@ -1,0 +1,13 @@
+n_qubits,entanglement,depth,two_qubit_gates
+2,linear,5,2
+2,full,5,2
+4,linear,11,6
+4,full,17,12
+6,linear,17,10
+6,full,29,30
+8,linear,23,14
+8,full,41,56
+10,linear,29,18
+10,full,53,90
+12,linear,35,22
+12,full,65,132

@@ -1,0 +1,17 @@
+dataset,chosen,times_chosen
+breast_cancer,Z r1 s0.25,7
+breast_cancer,Z r1 s0.5,2
+breast_cancer,Z r2 s0.5,1
+circles,Z r1 s0.25,4
+circles,Z r1 s1.0,3
+circles,Z r2 s0.5,1
+circles,Z r2 s1.0,2
+iris,Z r1 s0.25,2
+iris,Z r1 s0.5,4
+iris,Z r1 s1.0,1
+iris,Z r2 s0.25,1
+iris,ZZ r1 s0.5,1
+iris,ZZ r2 s0.25,1
+moons,Z r2 s0.5,8
+moons,ZZ r1 s0.25,1
+moons,ZZ r2 s0.25,1

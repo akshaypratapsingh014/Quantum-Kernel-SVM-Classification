@@ -1,0 +1,35 @@
+study,method,n_qubits,n_train,seconds,circuit_runs
+vs_qubits,statevector,2,16,0.007525400025770068,16
+vs_qubits,classical RBF,2,16,0.0005154999671503901,0
+vs_qubits,Qiskit pair-by-pair,2,16,0.293620300013572,120
+vs_qubits,statevector,4,16,0.01354469999205321,16
+vs_qubits,classical RBF,4,16,0.0005567000480368733,0
+vs_qubits,Qiskit pair-by-pair,4,16,0.49258620000910014,120
+vs_qubits,statevector,6,16,0.02203849994111806,16
+vs_qubits,classical RBF,6,16,0.000534399994648993,0
+vs_qubits,Qiskit pair-by-pair,6,16,1.2631167999934405,120
+vs_qubits,statevector,8,16,0.034236400038935244,16
+vs_qubits,classical RBF,8,16,0.0005269999383017421,0
+vs_qubits,Qiskit pair-by-pair,8,16,2.7386583000188693,120
+vs_qubits,statevector,10,16,0.04858609999064356,16
+vs_qubits,classical RBF,10,16,0.0005585999460890889,0
+vs_qubits,Qiskit pair-by-pair,10,16,8.550030600046739,120
+vs_qubits,statevector,12,16,0.0760040000313893,16
+vs_qubits,classical RBF,12,16,0.0005850000306963921,0
+vs_qubits,statevector,14,16,0.19078439997974783,16
+vs_qubits,classical RBF,14,16,0.0005564000457525253,0
+vs_samples,statevector,4,20,0.01893030002247542,20
+vs_samples,classical RBF,4,20,0.00045499997213482857,0
+vs_samples,Qiskit pair-by-pair,4,20,0.7437358000315726,190
+vs_samples,statevector,4,40,0.04035310004837811,40
+vs_samples,classical RBF,4,40,0.0005734999431297183,0
+vs_samples,Qiskit pair-by-pair,4,40,3.1208083999808878,780
+vs_samples,statevector,4,80,0.08013530005700886,80
+vs_samples,classical RBF,4,80,0.000547999981790781,0
+vs_samples,Qiskit pair-by-pair,4,80,12.982802500016987,3160
+vs_samples,statevector,4,160,0.15422080003190786,160
+vs_samples,classical RBF,4,160,0.0007876999443396926,0
+vs_samples,statevector,4,320,0.2756554998923093,320
+vs_samples,classical RBF,4,320,0.0014410000294446945,0
+vs_samples,statevector,4,640,0.577457100036554,640
+vs_samples,classical RBF,4,640,0.008760299999266863,0

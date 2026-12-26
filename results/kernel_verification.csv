@@ -1,0 +1,5 @@
+dataset,map,n_train,seconds,symmetric,diag_is_1,min_eigenvalue,positive_semidefinite,"values_in_[0,1]",offdiag_mean,offdiag_std
+moons,ZZ r2 linear,140,0.3,True,True,-1.1339813289290473e-14,True,True,0.28340453246600944,0.24324062524925144
+circles,ZZ r2 linear,140,0.2,True,True,-2.101631721354515e-14,True,True,0.35686997892161654,0.23863440313952344
+iris,ZZ r2 linear,70,0.2,True,True,0.061631479394977026,True,True,0.08440495090865427,0.10030534288722368
+breast_cancer,ZZ r2 linear,140,0.5,True,True,0.005839123887442584,True,True,0.08914349248112861,0.10322151161918552
