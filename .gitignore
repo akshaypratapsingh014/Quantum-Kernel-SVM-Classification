@@ -1,0 +1,78 @@
+# =====================================================================
+# .gitignore for the Quantum Kernel SVM project
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Python bytecode and caches
+# ---------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# ---------------------------------------------------------------------
+# Virtual environments (recreate with: pip install -r requirements.txt)
+# ---------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------------------------------------------------------------------
+# Packaging / build output
+# ---------------------------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------------------------------------------------------------
+# Project-specific generated files
+# ---------------------------------------------------------------------
+# Saved kernel matrices (.npy). Regenerated in seconds by:
+#   python -m quantum.kernels
+cache/
+
+# Scratch / temporary experiment output
+tmp/
+scratch/
+*.tmp
+*.log
+
+# NOTE: results/ (CSV tables) and figures/ (PNG plots) are intentionally
+# TRACKED, because the README links to them. To stop tracking them,
+# uncomment the next two lines:
+# results/
+# figures/
+
+# ---------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------
+# Editors and IDEs
+# ---------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------------
+# Operating system files
+# ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------
+# Secrets (never commit these, for example IBM Quantum API tokens)
+# ---------------------------------------------------------------------
+.env
+.env.*
+*.token
+qiskit-ibm.json
